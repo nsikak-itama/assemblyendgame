@@ -1,0 +1,194 @@
+:root {
+  line-height: 1.5;
+  font-weight: 400;
+  
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #262626;
+  color: #D9D9D9;
+  padding: 20px;
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  min-width: 320px;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+
+header{
+  text-align: center;
+}
+
+
+.status{
+  background-color: #262626;
+  color: #262626;
+  text-align: center;
+  border-radius: 4px;
+}
+
+
+.won{
+  background-color: #10A95B;
+  color: rgba(255, 255, 255, 0.87);
+  text-align: center;
+  border-radius: 4px;
+}
+
+.won h2{
+  margin: 0;
+}
+
+.won p{
+  margin: 0;
+}
+
+
+.failed{
+  background-color: red;
+    color: rgba(255, 255, 255, 0.87);
+
+  text-align: center;
+  border-radius: 4px;
+}
+
+.failed h2{
+  margin: 0;
+}
+
+.failed p{
+  margin: 0;
+}
+
+.bye{
+  text-align: center;
+  background-color: purple;
+  color: white;
+}
+
+.bye h2{
+  margin: 0;
+}
+
+.bye p{
+  margin: 0;
+}
+
+
+.language-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: center;
+}
+
+.chip{
+      border-radius: 3px;
+    padding: 4.5px;
+    position: relative;
+}
+
+span.chip.lost::before {
+  content: "💀";
+  position: absolute;
+  display: flex;  align-items: center;
+  justify-content: center;  height: 100%;
+  width: 100%;
+  font-size: 0.85rem;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.word{
+  display: flex;
+  flex-wrap: wrap;
+  padding: 4em 0;
+  text-align: center;
+}
+
+.word span{
+  background-color: #323232;
+  font-size: 40px;
+  padding: 1em;
+  border-bottom: 1px solid #F9F4DA;
+  margin: 0 auto;
+}
+
+.word span + span {
+  margin-left: .5em;
+}
+
+
+.letter{
+  font-size: 14px;
+  padding: 1em;
+  cursor: pointer;
+  border-radius: 3PX;
+  background-color: #FCBA29;
+  border: none;
+  margin: 0 auto;
+}
+
+.wrong{
+  font-size: 14px;
+  padding: 1em;
+  cursor: pointer;
+  border-radius: 3PX;
+  background-color: red;
+  border: none;
+  margin: 0 auto;
+}
+
+
+.correct{
+  font-size: 14px;
+  padding: 1em;
+  cursor: pointer;
+  border-radius: 3PX;
+  background-color: green;
+  border: none;
+  margin: 0 auto;
+}
+
+
+.keyboard{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newgame{
+  padding: .4em;
+  border-radius: 4px;
+  margin: 0 auto;
+  text-align: center;
+  width: 300px;
+  background-color: blue;
+}
+
+.err{
+  text-align: center;
+}
+
+
+
